@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+
+# Virtual envs
+.env
+.venv
+env/
+venv/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb
+
+# Unit test / coverage
+.coverage
+.tox/
+.pytest_cache/
+htmlcov/
+
+# Config / secrets
+*.env
+secrets.env
+config/local_settings.py
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS (Mac)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Docker
+docker/*.pid
+docker/*.log
+docker/data/
+docker-compose.override.yml
+
+# Reports / Artifacts
+*.out
+*.tmp
+*.bak
+*.jsonl
